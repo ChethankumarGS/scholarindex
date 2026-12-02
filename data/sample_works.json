@@ -1,0 +1,10 @@
+[
+  {"DOI": "10.1000/si.001", "title": ["Graph Methods for Citation Analysis"], "author": [{"given": "Asha", "family": "Rao"}, {"given": "Liam", "family": "Chen"}],
+   "container-title": ["Journal of Synthetic Informatics"], "issued": {"date-parts": [[2019]]}, "abstract": "<p>We study citation graphs and ranking.</p>", "reference": []},
+  {"DOI": "10.1000/si.002", "title": ["Ranking Articles by Citation Count"], "author": [{"given": "Maria", "family": "Silva"}],
+   "container-title": ["Journal of Synthetic Informatics"], "issued": {"date-parts": [[2021]]}, "abstract": "Citation counts and their limits for ranking.", "reference": [{"DOI": "10.1000/SI.001"}]},
+  {"DOI": "10.1000/si.003", "title": ["Metadata Quality in Open Repositories"], "author": [{"given": "Asha", "family": "Rao"}],
+   "container-title": ["Open Data Review"], "issued": {"date-parts": [[2022]]}, "abstract": "Missing metadata fields in repositories.", "reference": [{"DOI": "10.1000/si.001"}, {"DOI": "10.1000/si.002"}]},
+  {"DOI": "10.1000/si.004", "title": ["Search Interfaces for Scholars"], "author": [{"given": "Noor", "family": "Ahmed"}],
+   "container-title": ["Open Data Review"], "issued": {"date-parts": [[2023]]}, "abstract": "Filtering by year and journal in search interfaces.", "reference": [{"DOI": "10.1000/si.003"}]}
+]
