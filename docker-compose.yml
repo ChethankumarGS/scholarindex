@@ -1,0 +1,13 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: scholarindex
+      POSTGRES_USER: scholar
+      POSTGRES_PASSWORD: scholar
+  api:
+    build: .
+    environment:
+      DATABASE_URL: postgresql://scholar:scholar@db:5432/scholarindex
+    ports: ["8000:8000"]
+    depends_on: [db]
